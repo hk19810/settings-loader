@@ -1,0 +1,5 @@
+name: orders
+port: 8080
+hosts:
+  - orders-1.internal
+  - orders-2.internal
